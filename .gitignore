@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.idea
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Configuration files with potential secrets
+secrets.yaml
+keys.json
+resumer/**/*.txt
+resumer/reports/*.md
+resumer/pdf_output/*.pdf
